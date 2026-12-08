@@ -9,7 +9,7 @@ const adressSchema = new mongoose.Schema({
     
         fullName: String,
         phone: String,
-        addressline: String,
+        addressLine: String,
         city: String,
         province: String,
         postalcode: String
