@@ -9,9 +9,9 @@ const adressSchema = new mongoose.Schema({
     
         fullName: String,
         phone: String,
-        adressline: String,
+        addressline: String,
         city: String,
-        provine: String,
+        province: String,
         postalcode: String
 },
 {timestamps: true}
